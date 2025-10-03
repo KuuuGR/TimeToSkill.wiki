@@ -1,8 +1,3 @@
----
-title: "License"
-date: 2025-10-03
----
-
 # License (MIT)
 
 ```text
