@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **TimeToSkill** is a fully offline app designed with privacy in mind. :contentReference[oaicite:0]{index=0}
 
 ## What data do we collect?
