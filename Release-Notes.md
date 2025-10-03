@@ -1,5 +1,3 @@
-# TimeToSkill – Release Notes
-
 ## Version 1.4 (2025)
 • **Statistics**: new Time Distribution and Global Time Distribution views  
 • **Counters & Progress UI**: Counter Ring and a Manage Counters screen  
