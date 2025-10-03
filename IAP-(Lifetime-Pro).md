@@ -7,9 +7,6 @@ Open the in-app paywall and tap **Buy Lifetime Pro**. Price is shown in your loc
 **How to restore**  
 On any device signed in with the same Apple ID: open the paywall and tap **Restore Purchases**.
 
-**Family Sharing**  
-If enabled in App Store Connect, eligible family members can share the unlock.
-
 **Privacy & Terms**  
 - [[Privacy Policy]]  
 - [[Terms of Use]]
