@@ -1,5 +1,3 @@
-# Terms of Use
-
 By using the TimeToSkill app, you agree to the following:
 
 - The app is provided “as is”, without warranties of any kind.
