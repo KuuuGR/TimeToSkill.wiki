@@ -1,5 +1,3 @@
-# Support
-
 Have a question or found a bug? I’d love to help.
 
 - Email: **etaosin@gmail.com**
