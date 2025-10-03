@@ -20,6 +20,3 @@
 - Offline-first design.
 
 ---
-
-See the latest builds and tags on **Releases**:  
-https://github.com/gregkaps/TimeToSkill/releases
