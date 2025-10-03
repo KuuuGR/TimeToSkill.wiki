@@ -12,7 +12,7 @@ Track your time. Learn smarter. Grow with patience.
 - 👉 [[IAP (Lifetime Pro)]]
 
 **Project links**
-- [**Repository:**](https://github.com/KuuuGR/TimeToSkill)
+- [**Repository**](https://github.com/KuuuGR/TimeToSkill)
 - [**Issues**](https://github.com/KuuuGR/TimeToSkill/issues)
 - [**Releases**](https://github.com/KuuuGR/TimeToSkill/wiki/Release-Notes)
 
