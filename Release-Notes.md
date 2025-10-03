@@ -1,8 +1,3 @@
----
-title: "Release Notes"
-date: 2025-10-03
----
-
 # TimeToSkill – Release Notes
 
 ## Version 1.4 (2025)
