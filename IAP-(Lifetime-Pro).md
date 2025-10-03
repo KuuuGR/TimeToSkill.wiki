@@ -1,5 +1,3 @@
-# IAP (Lifetime Pro)
-
 **What it does**  
 A one-time, non-consumable purchase that unlocks all premium features forever. Restorable on any device using the same Apple ID.
 
