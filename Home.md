@@ -14,6 +14,6 @@ Track your time. Learn smarter. Grow with patience.
 **Project links**
 - **Repository:** https://github.com/KuuuGR/TimeToSkill
 - **Issues:** https://github.com/KuuuGR/TimeToSkill/issues
-- **Releases:** https://github.com/KuuuGR/TimeToSkill/wiki/Release-Notes
+- **Releases:** [Link](https://github.com/KuuuGR/TimeToSkill/wiki/Release-Notes)
 
 > These wiki pages are linked from the app’s paywall (Privacy & Terms). If your repo URL differs, update the links.
